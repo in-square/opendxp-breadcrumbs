@@ -1,0 +1,37 @@
+{
+  "name": "in-square/opendxp-breadcrumbs",
+  "description": "Breadcrumbs builder for OpenDXP documents with multisite and multilanguage support.",
+  "type": "library",
+  "keywords": ["opendxp", "breadcrumbs", "opendxp-plugin"],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/in-square/opendxp-breadcrumbs",
+  "authors": [
+    {
+      "name": "Wladyslaw Dudko",
+      "email": "w.dudko@insquare.pl",
+      "homepage": "https://insquare.pl/"
+    }
+  ],
+  "require": {
+    "php": "^8.3",
+    "open-dxp/opendxp": "^1.0",
+    "huluti/breadcrumbs-bundle": "^1.7",
+    "symfony/http-foundation": "^7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "InSquare\\OpendxpComponents\\Breadcrumbs\\": "src/"
+    }
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.12",
+    "phpstan/phpstan": "^1.8",
+    "phpstan/phpstan-symfony": "^1.2"
+  },
+  "scripts": {
+    "fix": [
+      "vendor/bin/php-cs-fixer fix --config=.php-cs --using-cache=no --diff --allow-risky=yes",
+      "vendor/bin/phpstan analyse -c phpstan.neon"
+    ]
+  }
+}
